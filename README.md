@@ -26,27 +26,27 @@ When Shohei Ohtani was a high school freshman, he used this method to become the
 
 2. **Install dependencies**
 
-```bash
+\`\`\`bash
 npm install
 # or use ni (auto-detects package manager)
 ni
-```
+\`\`\`
 
 3. **Set up your API key**
 
 Create a `.env.local` file in the root directory:
 
-```bash
+\`\`\`bash
 ANTHROPIC_API_KEY=your_api_key_here
-```
+\`\`\`
 
 Get your API key from [Anthropic Console](https://console.anthropic.com/)
 
 4. **Run the development server**
 
-```bash
+\`\`\`bash
 npm run dev
-```
+\`\`\`
 
 Open [http://localhost:3000](http://localhost:3000) to see the app.
 

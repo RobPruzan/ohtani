@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     description: "Transform any goal into a structured 64-cell action plan using the proven Harada Method.",
     images: ['/api/og'],
   },
+    generator: 'v0.app'
 };
 
 export default function RootLayout({

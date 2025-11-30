@@ -392,7 +392,7 @@ export function HaradaGrid({ plan, generatingState, gridRef }: HaradaGridProps) 
     return (
       <div
         key={`${sectionRow}-${sectionCol}-${cellRow}-${cellCol}`}
-        className={`${cellClasses} ${!isEmpty ? 'cursor-pointer' : ''} flex items-center justify-center`}
+        className={`${cellClasses} ${!isEmpty ? 'cursor-pointer' : ''} flex items-center justify-center flex-col`}
         onClick={handleClick}
       >
         {isEmpty ? (
